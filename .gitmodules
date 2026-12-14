@@ -11,6 +11,9 @@
 [submodule "arity"]
 	path = arity
 	url = https://github.com/jolars/arity-r
+[submodule "datamonger"]
+	path = datamonger
+	url = https://github.com/cran/datamonger
 [submodule "eulerr"]
 	path = eulerr
 	url = https://github.com/jolars/eulerr
